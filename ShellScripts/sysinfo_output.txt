@@ -1,0 +1,26 @@
+==========================================
+       SYSTEM INFORMATION REPORT
+==========================================
+Student Name : Abhinesh Kumar Singh
+Roll Number  : 2601730223
+Date         : Sun Nov 29 15:07:11 UTC 2026
+
+--------------- CPU DETAILS -------------
+CPU Model:
+ 11th Gen Intel(R) Core(TM) i5-11320H @ 3.20GHz
+CPU Cores:
+4 physical cores
+
+------------- MEMORY DETAILS ------------
+Total Memory: 3.7Gi
+Used Memory: 447Mi
+
+----------- TOP 3 CPU PROCESSES ----------
+    PID COMMAND         %CPU
+    100 systemd-udevd    0.1
+      1 systemd          0.0
+     53 systemd-journal  0.0
+
+==========================================
+Report generated successfully.
+==========================================
