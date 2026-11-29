@@ -1,0 +1,73 @@
+==========================================
+COMMAND 1: ls -la ~
+==========================================
+total 112
+drwxr-x--- 11 Abhinesh Abhinesh  4096 Nov 29 14:41 .
+drwxr-xr-x  3 root     root      4096 Oct 29 07:34 ..
+-rw-------  1 Abhinesh Abhinesh 24170 Nov 29 14:35 .bash_history
+-rw-r--r--  1 Abhinesh Abhinesh   220 Oct 29 07:34 .bash_logout
+-rw-r--r--  1 Abhinesh Abhinesh  3771 Oct 29 07:34 .bashrc
+drwxr-x---  4 Abhinesh Abhinesh  4096 Oct 29 07:35 .cache
+drwxr-x---  4 Abhinesh Abhinesh  4096 Oct 30 13:20 .config
+-rw-r--r--  1 Abhinesh Abhinesh    96 Nov 25 18:04 .gitconfig
+drwxr-xr-x  2 Abhinesh Abhinesh  4096 Oct 29 07:35 .landscape
+-rw-------  1 Abhinesh Abhinesh   408 Nov 29 14:41 .lesshst
+drwx------  3 Abhinesh Abhinesh  4096 Oct 29 07:38 .local
+-rw-r--r--  1 Abhinesh Abhinesh     0 Nov 29 07:05 .motd_shown
+-rw-r--r--  1 Abhinesh Abhinesh   807 Oct 29 07:34 .profile
+-rw-------  1 Abhinesh Abhinesh   558 Oct 29 17:41 .viminfo
+drwxr-xr-x  8 Abhinesh Abhinesh  4096 Nov 29 14:39 DeveloperPortfolio
+drwxr-xr-x  2 Abhinesh Abhinesh  4096 Nov 29 07:19 DeveloperPortfolio_Backups
+-rw-r--r--  1 Abhinesh Abhinesh  2375 Nov 29 14:22 README.md
+drwxr-xr-x  3 Abhinesh Abhinesh  4096 Nov 27 17:41 RealEstateListingPlatform
+drwxr-xr-x  2 Abhinesh Abhinesh  4096 Oct 30 12:53 cse103_backups
+drwxr-xr-x  4 Abhinesh Abhinesh  4096 Nov  7 08:14 cse103_lab
+-rwxr-xr-x  1 Abhinesh Abhinesh    92 Nov  2 04:59 habibi.sh
+-rw-r--r--  1 Abhinesh Abhinesh    31 Nov  2 05:04 naman.sh
+-rwxr-xr-x  1 Abhinesh Abhinesh   323 Nov  2 04:48 script.sh
+-rw-r--r--  1 Abhinesh Abhinesh     0 Oct 29 07:58 system_report.txt
+
+==========================================
+COMMAND 2: ps aux | head -10
+==========================================
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.4  24588 15680 ?        Ss   07:21   0:15 /sbin/init
+root           2  0.0  0.0   3820  2520 hvc0     Sl+  07:21   0:00 /init
+root           3  0.0  0.0   3680  2220 hvc0     S+   07:21   0:00 init-watcher
+root           7  0.0  0.0   4272  2756 hvc0     Sl+  07:21   0:02 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root          53  0.0  0.4  67064 18316 ?        S<s  07:21   0:11 /usr/lib/systemd/systemd-journald
+systemd+      88  0.0  0.3  22432 14532 ?        Ss   07:21   0:02 /usr/lib/systemd/systemd-resolved
+root         100  0.1  0.3  34728 12048 ?        Ss   07:21   0:37 /usr/lib/systemd/systemd-udevd
+root         168  0.0  0.0   2888  2076 ?        Ss   07:21   0:00 /bin/sh /usr/lib/systemd/scripts/chronyd-starter.sh -n -F 1
+root         169  0.0  0.0   4472  3152 ?        Ss   07:21   0:00 /usr/sbin/cron -f -P
+
+==========================================
+COMMAND 3: df -h
+==========================================
+Filesystem      Size  Used Avail Use% Mounted on
+none            1.9G     0  1.9G   0% /usr/lib/modules/6.18.58.1-microsoft-standard-WSL2
+/dev/sdb         97M   97M     0 100% /usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2
+none            1.9G  4.0K  1.9G   1% /mnt/wsl
+drivers         456G  273G  184G  60% /usr/lib/wsl/drivers
+/dev/sdd       1007G  1.6G  955G   1% /
+none            1.9G   80K  1.9G   1% /mnt/wslg
+none            1.9G     0  1.9G   0% /usr/lib/wsl/lib
+rootfs          1.9G  3.4M  1.9G   1% /init
+none            1.9G  520K  1.9G   1% /run
+none            1.9G     0  1.9G   0% /run/lock
+none            1.9G     0  1.9G   0% /run/shm
+none            1.9G   80K  1.9G   1% /mnt/wslg/versions.txt
+none            1.9G   80K  1.9G   1% /mnt/wslg/doc
+C:\             456G  273G  184G  60% /mnt/c
+tmpfs           1.9G     0  1.9G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           379M   12K  379M   1% /run/user/1000
+
+==========================================
+COMMAND 4: free -h
+==========================================
+               total        used        free      shared  buff/cache   available
+Mem:           3.7Gi       445Mi       3.1Gi       4.1Mi       240Mi       3.3Gi
+Swap:          1.0Gi          0B       1.0Gi
