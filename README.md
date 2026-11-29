@@ -1,81 +1,61 @@
+# Developer Ecosystem Portfolio
 
-# DeveloperPortfolio
-### Beginner Developer Ecosystem Portfolio – CSE103
-
-**Student Name:** Abhinesh Kumar Singh  
+**Student:** Abhinesh Kumar Singh  
+**Degree:** B.Tech CSE (AI & ML)  
 **University:** K.R. Mangalam University  
-**Degree:** B.Tech Computer Science Engineering  
-**Expected Graduation:** 2030
+**Expected Graduation:** June 2030
 
----
+## About
 
-## Project Overview
-
-This repository showcases my learning and practical skills developed throughout the semester. It contains evidence from four laboratory exercises covering Linux commands, Bash scripting, Git and GitHub, API interaction, and professional development.
+This repository showcases my technical skills and practical learning throughout my semester. It contains assignments and evidence covering Linux, Bash scripting, APIs, Git/GitHub, and professional development.
 
 ## Repository Structure
 
-```text
-DeveloperPortfolio/
-│
-├── Linux/
-│   └── Linux system profile and command outputs
-│
-├── ShellScripts/
-│   └── Bash automation scripts
-│
-├── API/
-│   └── API response JSON and Python scripts
-│
-├── Portfolio/
-│   ├── Abhinesh_Kumar_Singh_Resume.pdf
-│   └── Learning_Roadmap.md
-│
-├── Screenshots/
-│   └── Supporting screenshots
-│
-└── README.md
-```
+| Folder | Description |
+|---|---|
+| Linux/ | Linux commands and system documentation |
+| ShellScripts/ | Bash automation scripts |
+| API/ | REST API interaction and JSON data |
+| Portfolio/ | Resume and learning roadmap |
+| Screenshots/ | Assignment evidence |
 
-## Q1 – Linux System Profile (CO1)
+## Question 1 — Linux
 
-This section contains Linux system documentation and command outputs demonstrating basic Linux knowledge, system information, file management, and terminal operations.
+Linux system information, command outputs, hardware specifications, and binary conversion documentation.
 
-## Q2 – Shell Scripting (CO2)
+## Question 2 — Shell Scripting
 
-This section is dedicated to Bash shell scripts demonstrating automation, command execution, and scripting fundamentals.
+Bash automation scripts for system information, disk monitoring, and backups.
 
-## Q3 – Git, GitHub and API Interaction (CO3)
+## Question 3 — GitHub and API
 
-This section demonstrates Git version control, GitHub repository management, API interaction using Python, and JSON response handling.
+Git version control, GitHub workflow, REST API requests, and JSON processing.
 
-## Q4 – Professional Portfolio (CO4)
+## Question 4 — Professional Portfolio
 
-This section contains:
-- Professional Resume (PDF)
-- Learning Roadmap (Markdown)
-- LinkedIn Profile evidence
+Resume, learning roadmap, professional profile evidence, and portfolio website.
 
-## Screenshots
+## Technologies
 
-The Screenshots directory contains supporting visual evidence of the completed laboratory tasks and professional profiles.
-
-## Skills Developed
-
-- Python Programming
-- Linux Commands
-- Bash Shell Scripting
+- Linux / Ubuntu / WSL
+- Python
+- Bash
 - Git and GitHub
-- API Interaction
-- JSON Handling
-- Markdown Documentation
-- Professional Portfolio Development
+- REST APIs
+- JSON
+- Markdown
+- HTML and CSS
 
-## Career Objective
+## Career Goal
 
-My goal is to become a skilled software developer by strengthening my programming knowledge, building practical projects, and continuously learning new technologies.
+I aim to become a skilled software developer by strengthening my programming fundamentals, developing practical projects, and continuously learning new technologies.
+
+## Profiles
+
+- GitHub: https://github.com/abhinesh076-star
+- LinkedIn: https://www.linkedin.com/in/abhinesh-kumar-singh-0ba074431/
 
 ---
 
-**Created by:** Abhinesh Kumar Singh  
-**K.R. Mangalam University | CSE103**
+Created by **Abhinesh Kumar Singh**  
+K.R. Mangalam University
