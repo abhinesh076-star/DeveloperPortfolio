@@ -1,0 +1,278 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Abhinesh Kumar Singh, B.Tech CSE AI & ML student at K.R. Mangalam University.">
+  <title>Abhinesh Kumar Singh | Developer Portfolio</title>
+
+  <style>
+    :root {
+      --bg: #0b1020;
+      --surface: #141c30;
+      --text: #edf2ff;
+      --muted: #a7b3ca;
+      --accent: #70a5ff;
+      --border: #293650;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .container { width: min(1050px, 90%); margin: auto; }
+
+    header {
+      padding: 22px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    .logo { font-weight: bold; font-size: 1.2rem; }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 22px;
+      flex-wrap: wrap;
+    }
+
+    nav a { color: var(--text); }
+
+    .hero { padding: 100px 0 85px; }
+
+    .tag {
+      color: var(--accent);
+      font-weight: bold;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      font-size: .8rem;
+    }
+
+    h1 {
+      font-size: clamp(2.4rem, 7vw, 4.5rem);
+      line-height: 1.15;
+      margin: 18px 0;
+    }
+
+    .hero p, .section-intro {
+      color: var(--muted);
+      max-width: 680px;
+      font-size: 1.08rem;
+    }
+
+    .buttons { display: flex; gap: 14px; margin-top: 28px; flex-wrap: wrap; }
+
+    .btn {
+      display: inline-block;
+      padding: 11px 20px;
+      border: 1px solid var(--accent);
+      border-radius: 8px;
+      font-weight: bold;
+    }
+
+    .btn.primary { background: var(--accent); color: #081225; }
+
+    section { padding: 65px 0; border-top: 1px solid var(--border); }
+
+    h2 { font-size: 2rem; margin-bottom: 18px; }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 18px;
+      margin-top: 28px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 24px;
+    }
+
+    .card h3 { margin-bottom: 10px; }
+    .card p { color: var(--muted); }
+    .card a { display: inline-block; margin-top: 14px; }
+
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 25px;
+    }
+
+    .skill {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 7px;
+      padding: 8px 14px;
+      color: var(--muted);
+    }
+
+    footer {
+      padding: 30px 0;
+      text-align: center;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+    }
+
+    @media (max-width: 600px) {
+      nav { align-items: flex-start; flex-direction: column; }
+      .hero { padding: 70px 0; }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <div class="logo">Abhinesh.dev</div>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="tag">Student Developer · AI & ML</div>
+        <h1>Hi, I'm Abhinesh Kumar Singh.</h1>
+        <p>
+          A B.Tech Computer Science student specializing in Artificial
+          Intelligence and Machine Learning at K.R. Mangalam University,
+          Gurugram. I'm building my foundations in programming, Linux,
+          Git, and software development through practical projects.
+        </p>
+        <div class="buttons">
+          <a class="btn primary" href="#projects">Explore Projects</a>
+          <a class="btn" href="https://github.com/abhinesh076-star"
+             target="_blank" rel="noopener noreferrer">GitHub Profile</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container">
+        <h2>About Me</h2>
+        <p class="section-intro">
+          I am currently pursuing B.Tech in Computer Science and
+          Engineering (AI & ML) at K.R. Mangalam University.
+          I enjoy learning how technology works and applying what I
+          learn through hands-on assignments, experiments, and projects.
+          My expected graduation is June 2030.
+        </p>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="container">
+        <h2>Technical Skills</h2>
+        <p class="section-intro">
+          Technologies and tools I am currently learning and practising.
+        </p>
+        <div class="skills">
+          <span class="skill">Python · Beginner</span>
+          <span class="skill">Linux / Ubuntu</span>
+          <span class="skill">Bash · Beginner</span>
+          <span class="skill">Git & GitHub</span>
+          <span class="skill">VS Code</span>
+          <span class="skill">Tinkercad</span>
+          <span class="skill">REST APIs · Basics</span>
+          <span class="skill">JSON</span>
+          <span class="skill">Markdown</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="container">
+        <h2>Projects & Practical Work</h2>
+        <p class="section-intro">
+          A selection of projects and technical work from my learning journey.
+        </p>
+
+        <div class="grid">
+          <article class="card">
+            <h3>Developer Ecosystem Portfolio</h3>
+            <p>
+              A portfolio demonstrating Linux commands, Bash automation,
+              Git, API interaction, technical documentation, and career planning.
+            </p>
+            <a href="https://github.com/abhinesh076-star/DeveloperPortfolio"
+               target="_blank" rel="noopener noreferrer">View GitHub Repository →</a>
+          </article>
+
+          <article class="card">
+            <h3>PartWeave</h3>
+            <p>
+              A project exploring computer component compatibility,
+              reuse, and sustainable technology through a circular-economy approach.
+            </p>
+            <span class="tag">In Progress</span>
+          </article>
+
+          <article class="card">
+            <h3>CSE103 Linux & Git Lab</h3>
+            <p>
+              Practical coursework involving Linux filesystem operations,
+              Git workflows, and repository organization.
+            </p>
+            <a href="https://github.com/abhinesh076-star/cse103-lab-LAB3"
+               target="_blank" rel="noopener noreferrer">View Lab Repository →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <h2>Let's Connect</h2>
+        <p class="section-intro">
+          I'm interested in learning, collaborating, and connecting with
+          people in technology and software development.
+        </p>
+        <div class="buttons">
+          <a class="btn primary"
+             href="https://github.com/abhinesh076-star"
+             target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a class="btn"
+             href="https://www.linkedin.com/in/abhinesh-kumar-singh-0ba074431/"
+             target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a class="btn" href="mailto:abhinesh076@gmail.com">Email Me</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>© 2026 Abhinesh Kumar Singh · Built with HTML and CSS.</p>
+    </div>
+  </footer>
+</body>
+</html>
